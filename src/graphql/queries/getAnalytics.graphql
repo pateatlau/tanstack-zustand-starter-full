@@ -1,0 +1,6 @@
+query GetAnalytics {
+  stats {
+    totalUsers
+    revenue
+  }
+}
